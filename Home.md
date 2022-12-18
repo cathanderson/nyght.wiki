@@ -1,1 +1,1 @@
-Welcome to the nyght wiki!
+Welcome to the Nyght wiki!
