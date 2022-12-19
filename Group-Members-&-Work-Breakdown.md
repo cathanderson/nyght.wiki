@@ -8,10 +8,10 @@
 
 ### Brian Yu - Backend Lead
 
-* **Monday**: 
-* **Tuesday**: 
-* **Wednesday**: 
-* **Thursday**: 
+* **Monday**: Generate seeds, start user auth. Create skeleton models and routes for itineraries and seeded data.
+* **Tuesday**: Work on models and routes for itineraries and data; start researching email API and implementing.
+* **Wednesday**: Finish implementing email API. Implement backend support for Google Maps.
+* **Thursday**: Work on Google Maps API.
 * **Friday**: Tie up loose ends, prepare for presentation
 
 ### Evan Ryan - Flex Lead
