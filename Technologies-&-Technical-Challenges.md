@@ -11,6 +11,8 @@ Frontend components will be written in React.
 
 ## Backend: Express / Node.js
 
+Express will be used to provide adequate response data to the frontend of NYMPH. Models will be made for the user, events, and itineraries.
+
 ## **API:** Google Maps
 
 To render out the locations of events, restaurants, etc. NYGHT uses Google Maps API. After confirming an itinerary of events, NYGHT will provide a Google Maps that shows the locations of each place. 
