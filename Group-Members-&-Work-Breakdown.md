@@ -16,8 +16,8 @@
 
 ### Evan Ryan - Flex Lead
 
-* **Monday**: 
-* **Tuesday**: 
-* **Wednesday**: 
-* **Thursday**: 
+* **Monday**: Combine blueprint of front and back end architecture. Work with Brian on building the database and connecting it to the app.
+* **Tuesday**: Ensure all components for splash + generator UI are implemented.
+* **Wednesday**: Implement itineraries CRUD
+* **Thursday**: Include Google Maps, email.
 * **Friday**: Tie up loose ends, prepare for presentation
